@@ -17,6 +17,9 @@ This project targets **Debian 13 + GNOME** and presents itself as **OSINT + OPSE
 
 This project requires basic Linux terminal knowledge to setup and operate. Such skills include downloading git, cloning repos, giving execute file permissions, running as sudo, rebooting, etc. 
 
+The approximate run-time of the setup.sh script will be 30 minutes to 2 hours depending on internet speeds and power of devices. It is
+a one time-setup and will be updated frequently. Tips/comments welcomed.
+
 ---
 
 ## Table of Contents
