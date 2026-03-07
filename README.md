@@ -23,7 +23,6 @@ This project targets **Debian 13 + GNOME** and presents itself as **OSINT + OPSE
 - [What This Repository Contains](#what-this-repository-contains)
 - [Core Features](#core-features)
 - [Supported Environment](#supported-environment)
-- [Repository Structure](#repository-structure)
 - [Tool Categories](#tool-categories)
 - [Setup Workflow](#setup-workflow)
 - [Navigator Interface](#navigator-interface)
@@ -56,6 +55,7 @@ This repository is an automation-focused bootstrap system for building a dedicat
 
 The project emphasizes convenience and organization rather than bundling software directly. Most tools are installed from their official upstream sources by using package managers, `pipx`, `git clone`, Flatpak, or official release downloads.
 
+This project requires basic Linux terminal knowledge to setup and operate. Such skills include downloading git, cloning repos, giving execute file permissions, running as sudo, rebooting, etc. 
 ---
 
 ## What This Repository Contains
@@ -136,29 +136,6 @@ This project is written and organized around:
 - **Target use case:** dedicated VM or lab system
 
 It may work on similar Debian-based environments, but the scripts and desktop assumptions are clearly tuned for Debian 13 + GNOME.
-
----
-
-## Repository Structure
-
-Suggested repository layout:
-
-```text
-.
-├── README.md
-├── setup.sh
-├── navigation.sh
-├── DISCLAIMER.txt
-├── THIRD_PARTY_NOTICES.md
-└── ...
-```
-
-You may rename files to match your preferred repo style, but a clean and conventional version would be:
-
-- `setup.sh` → main bootstrap installer
-- `navigation.sh` → launcher / navigator
-- `DISCLAIMER.txt` → legal use notice
-- `THIRD_PARTY_NOTICES.md` → upstream attributions and license context
 
 ---
 
@@ -509,46 +486,10 @@ The script attempts automatic virtual-environment installs by checking common re
 
 ---
 
-## Roadmap Ideas
-
-Potential future improvements for the repository:
-
-- split monolithic setup into smaller install modules
-- add install profiles such as `minimal`, `standard`, and `full`
-- add post-install verification tests
-- add export/import support for extension and browser state
-- add optional reporting of installed tool versions
-- generate a machine-readable manifest of installed components
-- improve distro compatibility checks
-- add safer rollback or uninstall helpers
-
----
-
-## Contributing
-
-Contributions that improve reliability, maintainability, or documentation are helpful, especially around:
-
-- dependency fixes
-- upstream URL changes
-- broken package steps
-- launcher improvements
-- documentation quality
-- safer install defaults
-- Debian 13 testing and validation
-
-When submitting changes:
-
-1. keep the repo focused on lawful research and defensive use
-2. preserve upstream attribution
-3. avoid bundling third-party code unless licensing is clearly handled
-4. document any new dependency source or browser extension added
-
----
-
 ## Credits
 
 ### Project author
-Repository author / maintainer.
+Repository author = Lafortex
 
 ### Methodology inspiration
 This project acknowledges inspiration from:
