@@ -15,6 +15,8 @@ This repository is designed to automate the setup of a research-focused OSINT an
 
 This project targets **Debian 13 + GNOME** and presents itself as **OSINT + OPSEC VM Bootstrap v11** with a companion **Tool Navigator** menu script. It also keeps installation logs and distinguishes between required failures and optional skipped items during setup.
 
+This project requires basic Linux terminal knowledge to setup and operate. Such skills include downloading git, cloning repos, giving execute file permissions, running as sudo, rebooting, etc. 
+
 ---
 
 ## Table of Contents
@@ -55,7 +57,6 @@ This repository is an automation-focused bootstrap system for building a dedicat
 
 The project emphasizes convenience and organization rather than bundling software directly. Most tools are installed from their official upstream sources by using package managers, `pipx`, `git clone`, Flatpak, or official release downloads.
 
-This project requires basic Linux terminal knowledge to setup and operate. Such skills include downloading git, cloning repos, giving execute file permissions, running as sudo, rebooting, etc. 
 ---
 
 ## What This Repository Contains
