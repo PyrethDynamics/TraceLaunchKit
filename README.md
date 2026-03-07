@@ -1,4 +1,4 @@
-# OSINT + OPSEC VM Bootstrap
+# ReconForge
 
 A Debian 13 + GNOME bootstrap project that installs, configures, and organizes a large OSINT, digital investigation, privacy, and defensive security toolkit into a structured workstation.
 
