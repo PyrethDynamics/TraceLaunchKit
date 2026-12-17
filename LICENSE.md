@@ -1,6 +1,6 @@
 # MIT License
 
-Copyright (c) 2026 LAFORTEX
+Copyright (c) 2026 Pyreth Dynamics
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -13,10 +13,13 @@ The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
 This license applies only to the original code, structure, and documentation in
-this repository created for this project. It does **not** replace, override, or
-relicense any third-party software, browser extensions, packages, frameworks,
-or external tools referenced, installed, downloaded, or used by this project.
-Those components remain subject to their own respective licenses and terms.
+this repository created for TraceLaunchKit (including `setup.sh`,
+`navigation.sh`, `lib/tlk-common.sh`, and the Markdown documentation). It does
+**not** replace, override, or relicense any third-party software, browser
+extensions, packages, frameworks, Python packages, Flatpak applications, or
+external tools referenced, installed, downloaded, or used by this project.
+Those components remain subject to their own respective licenses and terms
+(see `THIRD_PARTY_NOTICES.md`).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

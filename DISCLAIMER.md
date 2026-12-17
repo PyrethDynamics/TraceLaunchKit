@@ -42,19 +42,18 @@ By downloading, cloning, running, modifying, or distributing this repository, yo
 
 ## Third-Party Software Notice
 
-This repository installs, configures, and organizes a large number of **third-party tools** from their respective upstream authors and maintainers. As described in the third-party notices, most software is obtained through official or standard distribution mechanisms such as `apt`, `flatpak`, `pipx`, `git clone`, and official upstream downloads. These tools remain the property of their respective authors and are governed by their own licenses and terms. fileciteturn4file11L3-L20
+This repository installs, configures, and organizes a large number of **third-party tools** from their respective upstream authors and maintainers. As described in the third-party notices, most software is obtained through official or standard distribution mechanisms such as `apt`, `flatpak`, `pipx`, `uv`, `git clone`, and official upstream downloads. These tools remain the property of their respective authors and are governed by their own licenses and terms.
 
-This project does **not** claim ownership of third-party software. Inclusion of a tool in this repository does **not** imply that the tool’s authors endorse this project, its maintainer, or any user of this repository. fileciteturn4file12L115-L119
+This project does **not** claim ownership of third-party software. Inclusion of a tool in this repository does **not** imply that the tool’s authors endorse this project, its maintainer, or any user of this repository.
 
 See the following files for additional information:
 
 - `THIRD_PARTY_NOTICES.md`
-- `LICENSES.md`
-- `LICENSE`
+- `LICENSE.md`
 
 ## No Affiliation or Endorsement
 
-This project is an independent community repository. It is **not affiliated with, endorsed by, sponsored by, or officially connected to** any company, vendor, upstream project, software author, platform operator, law enforcement agency, government body, or organization mentioned in the repository.
+TraceLaunchKit is an independent project maintained by Pyreth Dynamics. It is **not affiliated with, endorsed by, sponsored by, or officially connected to** any company, vendor, upstream project, software author, platform operator, law enforcement agency, government body, or organization mentioned in the repository.
 
 Any references to third-party names, trademarks, services, add-ons, packages, distributions, or resources are provided for identification, attribution, compatibility, or interoperability purposes only.
 
@@ -111,6 +110,12 @@ OSINT, cybersecurity, privacy, digital forensics, and reconnaissance tooling can
 Even publicly available information may be subject to restrictions depending on jurisdiction, platform policy, terms of service, data protection law, employment policy, or the context in which the information is collected or used.
 
 You are responsible for understanding those limits before using any tool or workflow provided by this repository.
+
+## Optional Third-Party Content
+
+Some optional steps download material published by third parties, for example the IntelTechniques search-tool pages and (only when `TLK_FF_TEMPLATE=1` is set) the IntelTechniques Firefox profile template, or helper scripts that require your own IntelTechniques credentials (`IT_USER` / `IT_PASS`). That material belongs to its publisher and is subject to its terms; you are responsible for having the right to use it.
+
+Some installed tools query third-party services (search engines, social networks, breach-lookup APIs, Instagram data providers, Google Gemini, Telegram, etc.). Using them may require accounts or API keys, may be subject to those services' terms of service, and may be rate-limited or blocked at any time.
 
 ## Changes and Updates
 
